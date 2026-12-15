@@ -37,6 +37,14 @@ h1 em{color:var(--accent);font-style:normal}
 .btn:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(30,42,56,.08)}
 .btn.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
 .hint{color:var(--muted);font-size:13px;margin-top:16px}
+.founders{margin-top:20px;padding:20px 22px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.founders .label{font-size:12px;letter-spacing:.16em;color:var(--accent);font-weight:700;margin-bottom:8px}
+.founders p{margin:0;font-size:15px}
+.story-lead{font-family:"Songti SC","STSong","Noto Serif SC",serif;font-size:clamp(20px,2.6vw,26px);line-height:1.7;color:#24313f;margin:0 0 24px}
+.timeline{display:grid;gap:12px;margin-top:8px}
+.tl{display:flex;gap:18px;align-items:baseline;padding:14px 18px;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.tl b{font-size:13px;letter-spacing:.08em;color:var(--accent);min-width:112px}
+.tl span{font-size:15px;color:#3b4652}
 section{padding:46px 0;border-top:1px solid var(--line)}
 .sec-label{font-size:12px;letter-spacing:.16em;color:var(--accent);font-weight:700;margin:0 0 10px}
 h2{font-family:"Songti SC","STSong","Noto Serif SC",serif;font-size:clamp(26px,4vw,38px);line-height:1.3;margin:0 0 18px}
@@ -50,6 +58,16 @@ p{margin:0 0 14px;color:#3b4652}
 .list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;margin:20px 0 0;padding:0;list-style:none}
 .list li{padding:14px 0;border-bottom:1px dashed var(--line);color:#3b4652}
 .list b{color:var(--ink)}
+.subhead{font-family:"Songti SC","STSong","Noto Serif SC",serif;font-size:20px;margin:28px 0 0}
+.records{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.record{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 20px 18px;display:flex;flex-direction:column}
+.record .tag{font-size:11px;letter-spacing:.1em;color:var(--accent);font-weight:700;margin-bottom:8px}
+.record h3{font-size:16px;line-height:1.5;margin:0 0 8px}
+.record p{font-size:13px;color:var(--muted);line-height:1.7;margin:0 0 12px;flex:1}
+.record a{font-size:13px;font-weight:700;color:var(--accent)}
+.record a:hover{text-decoration:underline;text-underline-offset:3px}
+.record-perm{font-size:12px;color:var(--muted);margin-top:14px}
+.record-perm a{color:var(--accent);font-weight:700}
 .vow{margin:16px 0 0;padding:28px 26px;border-radius:22px;background:linear-gradient(135deg,#1f2d3b,#2f6f5e);color:#fff}
 .vow p{color:#e7efe9;font-size:clamp(20px,2.8vw,27px);font-family:"Songti SC","STSong","Noto Serif SC",serif;line-height:1.5;margin:0}
 .vow small{display:block;margin-top:14px;color:rgba(255,255,255,.7);font-size:13px;letter-spacing:.04em}
@@ -68,7 +86,7 @@ footer{padding:30px 0 46px;border-top:1px solid var(--line);color:var(--muted);f
 @media (max-width:760px){
   nav.links{display:none}
   .hero{padding:46px 0 38px}
-  .grid,.list{grid-template-columns:1fr}
+  .grid,.list,.records{grid-template-columns:1fr}
   .joinbox{grid-template-columns:1fr;padding:22px}
   .actions{gap:10px}
 }
@@ -83,6 +101,7 @@ footer{padding:30px 0 46px;border-top:1px solid var(--line);color:var(--muted);f
       <a href="#about">关于</a>
       <a href="#doing">我们在做什么</a>
       <a href="#where">在哪里相聚</a>
+      <a href="records.html">会议纪要与文章</a>
       <a href="#join">加入</a>
     </nav>
   </div>
@@ -94,10 +113,11 @@ footer{padding:30px 0 46px;border-top:1px solid var(--line);color:var(--muted);f
     <h1>连接一万个<br><em>有爱的人</em></h1>
     <p class="lead">磁果冻广场是一个通过社群基础设施建设与治理协议设计，打造令人振奋的交流生产环境，让秉持爱的理念相聚的人们获得行动力与安全感的地方。</p>
     <div class="actions">
-      <a class="btn primary" href="https://magjel.zulipchat.com" target="_blank" rel="noopener">进入 Zulip 社区</a>
-      <a class="btn" href="#join">怎么加入</a>
+      <a class="btn primary" href="#join">怎么加入</a>
+      <a class="btn" href="records.html">会议纪要与文章</a>
+      <a class="btn" href="https://magjel.zulipchat.com" target="_blank" rel="noopener">公共实验口 · Zulip</a>
     </div>
-    <p class="hint">2026 年 3 月成立 · 6 月 2 日更名为「磁果冻广场」</p>
+    <p class="hint">2026 年 3 月，花花、六朝声、山禾、抟风、雍者共同创立；同年 6 月 2 日更名为「磁果冻广场」。</p>
   </section>
 
   <section id="about">
@@ -120,13 +140,20 @@ footer{padding:30px 0 46px;border-top:1px solid var(--line);color:var(--muted);f
 
   <section id="where">
     <p class="sec-label">在哪里相聚</p>
-    <h2>几个可以走进来的地方</h2>
+    <h2>主群在微信，<br>公开实验口在 Zulip</h2>
     <ul class="list">
-      <li><b>果冻大厅</b>　公共讨论的地方，聊聊最近在读的、在想的、在做的。</li>
-      <li><b>读书角</b>　一起读一本书，一章一章地聊。</li>
-      <li><b>新手村</b>　新朋友先在这里落地，认识一下大家。</li>
+      <li><b>微信群「磁果冻广场」</b>　主要的讨论、日常和活动在这里发生。</li>
+      <li><b>Zulip · 公共实验口</b>　公开的频道：果冻大厅、读书角、新手村；一些讨论和实验会在这里留下记录。</li>
       <li><b>微信公众号「磁果冻广场」</b>　内容与入口。</li>
     </ul>
+  </section>
+
+  <section id="records">
+    <p class="sec-label">记录</p>
+    <h2>会议纪要与文章</h2>
+    <p>我们把一起聊过的事、一起走过的地方，留在这里。</p>
+    <a class="btn primary" href="records.html">翻看会议纪要与文章 →</a>
+    <p class="record-perm">其中会议纪要与群费账本需要单独授权，放在该页最下方。</p>
   </section>
 
   <section id="vow">
@@ -141,14 +168,15 @@ footer{padding:30px 0 46px;border-top:1px solid var(--line);color:var(--muted);f
     <p class="sec-label">加入我们</p>
     <div class="joinbox">
       <div>
-        <h3>从 Zulip 开始</h3>
-        <p>我们的公共讨论在 Zulip。先在那边看看大家在聊什么，再决定要不要留下来。</p>
-        <a class="btn primary" href="https://magjel.zulipchat.com" target="_blank" rel="noopener">前往 magjel.zulipchat.com</a>
+        <h3>先看看，再进来</h3>
+        <p>主要的讨论和活动在微信「磁果冻广场」群，加群可由群友引荐。Zulip 是公开的实验口，可以直接先逛。</p>
+        <a class="btn primary" href="https://magjel.zulipchat.com" target="_blank" rel="noopener">进入公共实验口 · Zulip</a>
       </div>
       <ul class="ways">
-        <li><b>Zulip</b>magjel.zulipchat.com</li>
+        <li><b>主要讨论</b>微信群「磁果冻广场」</li>
+        <li><b>公共实验口</b>magjel.zulipchat.com</li>
         <li><b>微信公众号</b>磁果冻广场</li>
-        <li><b>加入方式</b>在 Zulip 自我介绍，或由一位群友引荐。</li>
+        <li><b>加入方式</b>由群友引荐进入微信群；Zulip 可以直接先逛。</li>
       </ul>
     </div>
   </section>
@@ -156,7 +184,7 @@ footer{padding:30px 0 46px;border-top:1px solid var(--line);color:var(--muted);f
 
 <footer>
   <div class="wrap foot">
-    <div>© 2026 磁果冻广场 · magjel.cn　<span class="note">站点正在建设中</span></div>
+    <div>© 2026 磁果冻广场 · magjel.cn　<span class="note">持续更新中</span></div>
     <div><a href="https://magjel.zulipchat.com" target="_blank" rel="noopener">magjel.zulipchat.com</a></div>
   </div>
 </footer>
