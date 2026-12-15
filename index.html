@@ -37,9 +37,6 @@ h1 em{color:var(--accent);font-style:normal}
 .btn:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(30,42,56,.08)}
 .btn.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
 .hint{color:var(--muted);font-size:13px;margin-top:16px}
-.founders{margin-top:20px;padding:20px 22px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
-.founders .label{font-size:12px;letter-spacing:.16em;color:var(--accent);font-weight:700;margin-bottom:8px}
-.founders p{margin:0;font-size:15px}
 section{padding:46px 0;border-top:1px solid var(--line)}
 .sec-label{font-size:12px;letter-spacing:.16em;color:var(--accent);font-weight:700;margin:0 0 10px}
 h2{font-family:"Songti SC","STSong","Noto Serif SC",serif;font-size:clamp(26px,4vw,38px);line-height:1.3;margin:0 0 18px}
@@ -53,15 +50,6 @@ p{margin:0 0 14px;color:#3b4652}
 .list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;margin:20px 0 0;padding:0;list-style:none}
 .list li{padding:14px 0;border-bottom:1px dashed var(--line);color:#3b4652}
 .list b{color:var(--ink)}
-.subhead{font-family:"Songti SC","STSong","Noto Serif SC",serif;font-size:20px;margin:28px 0 0}
-.records{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
-.record{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 20px 18px;display:flex;flex-direction:column}
-.record .tag{font-size:11px;letter-spacing:.1em;color:var(--accent);font-weight:700;margin-bottom:8px}
-.record h3{font-size:16px;line-height:1.5;margin:0 0 8px}
-.record p{font-size:13px;color:var(--muted);line-height:1.7;margin:0 0 12px;flex:1}
-.record a{font-size:13px;font-weight:700;color:var(--accent)}
-.record a:hover{text-decoration:underline;text-underline-offset:3px}
-.record-perm{font-size:12px;color:var(--muted);margin-top:14px}
 .vow{margin:16px 0 0;padding:28px 26px;border-radius:22px;background:linear-gradient(135deg,#1f2d3b,#2f6f5e);color:#fff}
 .vow p{color:#e7efe9;font-size:clamp(20px,2.8vw,27px);font-family:"Songti SC","STSong","Noto Serif SC",serif;line-height:1.5;margin:0}
 .vow small{display:block;margin-top:14px;color:rgba(255,255,255,.7);font-size:13px;letter-spacing:.04em}
@@ -80,7 +68,7 @@ footer{padding:30px 0 46px;border-top:1px solid var(--line);color:var(--muted);f
 @media (max-width:760px){
   nav.links{display:none}
   .hero{padding:46px 0 38px}
-  .grid,.list,.records{grid-template-columns:1fr}
+  .grid,.list{grid-template-columns:1fr}
   .joinbox{grid-template-columns:1fr;padding:22px}
   .actions{gap:10px}
 }
@@ -95,7 +83,6 @@ footer{padding:30px 0 46px;border-top:1px solid var(--line);color:var(--muted);f
       <a href="#about">关于</a>
       <a href="#doing">我们在做什么</a>
       <a href="#where">在哪里相聚</a>
-      <a href="#records">记录</a>
       <a href="#join">加入</a>
     </nav>
   </div>
@@ -109,7 +96,6 @@ footer{padding:30px 0 46px;border-top:1px solid var(--line);color:var(--muted);f
     <div class="actions">
       <a class="btn primary" href="https://magjel.zulipchat.com" target="_blank" rel="noopener">进入 Zulip 社区</a>
       <a class="btn" href="#join">怎么加入</a>
-      <a class="btn" href="#records">看看记录</a>
     </div>
     <p class="hint">2026 年 3 月成立 · 6 月 2 日更名为「磁果冻广场」</p>
   </section>
@@ -119,10 +105,6 @@ footer{padding:30px 0 46px;border-top:1px solid var(--line);color:var(--muted);f
     <h2>我们相信</h2>
     <p class="bigquote">「爱是永不止息」。我们想用系统设计，让转化自然发生——不依赖任何个人的意志或权威。</p>
     <p>磁果冻广场是一个组织生态设计品牌，也是一群想「一起玩一辈子」的人共同建造的社群。我们关心的是：怎样让一个社群不靠某个人撑着，也能持续运转；怎样让付出被看见，让善良有回报，让每个人都能在这里获得行动力和安全感。</p>
-    <div class="founders">
-      <div class="label">缘起</div>
-      <p>2026 年 3 月，花花、六朝声、山禾、抟风、雍者五人共同创立了这个社群。同年 6 月 2 日，它有了现在的名字——<b>磁果冻广场</b>。</p>
-    </div>
   </section>
 
   <section id="doing">
@@ -145,56 +127,6 @@ footer{padding:30px 0 46px;border-top:1px solid var(--line);color:var(--muted);f
       <li><b>新手村</b>　新朋友先在这里落地，认识一下大家。</li>
       <li><b>微信公众号「磁果冻广场」</b>　内容与入口。</li>
     </ul>
-  </section>
-
-  <section id="records">
-    <p class="sec-label">记录与资料</p>
-    <h2>留下来，才看得见</h2>
-    <p>一些公开的账本、会议纪要和一起写下的文章。腾讯文档里的部分内容需要授权查看；sooon.ai 的文章可以直接打开。</p>
-
-    <div class="records">
-      <article class="record">
-        <span class="tag">腾讯文档 · 需授权</span>
-        <h3>磁果冻广场公共记录 · 群费账目</h3>
-        <p>记录群费收支、贡献明细与公共账本。查看这份文档需要腾讯文档授权。</p>
-        <a href="https://docs.qq.com/smartsheet/DSkNieGRXYkVTb0RK" target="_blank" rel="noopener">打开公共记录 →</a>
-      </article>
-      <article class="record">
-        <span class="tag">腾讯文档 · 加密</span>
-        <h3>260314 社群治理讨论会会议纪要</h3>
-        <p>早期关于社群治理的讨论纪要。文档目前为加密状态，需要授权查看。</p>
-        <a href="https://docs.qq.com/doc/DSktKQVdEVWhIWmRR" target="_blank" rel="noopener">申请查看 →</a>
-      </article>
-    </div>
-
-    <h3 class="subhead">文章</h3>
-    <div class="records">
-      <article class="record">
-        <span class="tag">sooon.ai · 素问</span>
-        <h3>记四则素问村衍生即时通讯群组的参与感受</h3>
-        <p>四则群友投稿，关于在群里发生的温暖小事。</p>
-        <a href="https://sooon.ai/p/t/2QF7DhSEXlKlbtdwWDLnl1" target="_blank" rel="noopener">阅读原文 →</a>
-      </article>
-      <article class="record">
-        <span class="tag">sooon.ai · 素问</span>
-        <h3>一次线下举办的素友活动</h3>
-        <p>2026 年 3 月，18 位素友在上海的一天半。</p>
-        <a href="https://sooon.ai/p/t/5nIIv3fOigHQWY80WlBcdu" target="_blank" rel="noopener">阅读原文 →</a>
-      </article>
-      <article class="record">
-        <span class="tag">sooon.ai · 素问</span>
-        <h3>素友 2026 年端午大湾区聚会活动报告</h3>
-        <p>三天、23 人，从深圳到广州的一次相聚。</p>
-        <a href="https://sooon.ai/p/t/5N8ijzBuQgNv6r5uJvxxsx" target="_blank" rel="noopener">阅读原文 →</a>
-      </article>
-      <article class="record">
-        <span class="tag">sooon.ai · 素问</span>
-        <h3>素友 2026 年端午大湾区聚会感谢记录（节选）</h3>
-        <p>聚会之后，大家写给彼此的感谢。</p>
-        <a href="https://sooon.ai/p/t/5nhgfVqMczgvNzMStz8QCX" target="_blank" rel="noopener">阅读原文 →</a>
-      </article>
-    </div>
-    <p class="record-perm">外部链接的内容和访问权限以对应平台为准。</p>
   </section>
 
   <section id="vow">
@@ -224,7 +156,7 @@ footer{padding:30px 0 46px;border-top:1px solid var(--line);color:var(--muted);f
 
 <footer>
   <div class="wrap foot">
-    <div>© 2026 磁果冻广场 · magjel.cn　<span class="note">持续更新中</span></div>
+    <div>© 2026 磁果冻广场 · magjel.cn　<span class="note">站点正在建设中</span></div>
     <div><a href="https://magjel.zulipchat.com" target="_blank" rel="noopener">magjel.zulipchat.com</a></div>
   </div>
 </footer>
